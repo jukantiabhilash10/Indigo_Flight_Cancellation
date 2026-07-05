@@ -1,0 +1,21 @@
+origin_city,origin_airport_code,destination_city,destination_airport_code,scheduled_departure_time,scheduled_arrival_time,cancellation_reason,route_type,refund_status,day,month,weekday,predicted_passengers_affected
+Bengaluru,BLR,Mumbai,BOM,19:00,21:00,Regulatory Constraints,International,Pending,5,12,4,194.01406640095084
+Bengaluru,BLR,Mumbai,BOM,11:45,12:15,Operational Issues,International,Refunded,21,12,6,167.13569094275653
+Chennai,MAA,Hyderabad,HYD,18:15,20:15,Regulatory Constraints,Domestic,Pending,29,12,0,108.19574110111779
+Pune,PNQ,Delhi,DEL,14:30,17:15,Operational Issues,Domestic,Pending,17,12,2,166.32283828958808
+Chennai,MAA,Kolkata,CCU,18:15,21:45,Crew Shortage,International,Refunded,12,12,4,133.37778158438175
+Bengaluru,BLR,Pune,PNQ,04:00,06:45,Crew Shortage,International,Rescheduled,30,12,1,208.73483674635793
+Jaipur,JAI,Kolkata,CCU,05:30,08:45,Regulatory Constraints,International,Pending,18,12,3,131.72239113408375
+Ahmedabad,AMD,Mumbai,BOM,01:45,02:15,Regulatory Constraints,Domestic,Refunded,15,12,0,189.59179017487173
+Pune,PNQ,Delhi,DEL,15:30,18:30,Operational Issues,Domestic,Rescheduled,2,12,1,205.86183686299117
+Pune,PNQ,Jaipur,JAI,00:15,02:00,Crew Shortage,Domestic,Rescheduled,28,12,6,101.69651302071655
+Kolkata,CCU,Chennai,MAA,09:00,12:45,Operational Issues,International,Refunded,24,12,2,68.02286021679369
+Pune,PNQ,Jaipur,JAI,15:00,17:00,Crew Shortage,Domestic,Pending,28,12,6,91.6486402077365
+Kolkata,CCU,Ahmedabad,AMD,19:45,21:00,Operational Issues,Domestic,Rescheduled,6,12,5,102.53519709136076
+Chennai,MAA,Delhi,DEL,10:45,13:30,Operational Issues,International,Rescheduled,13,12,5,90.96953158473826
+Kolkata,CCU,Mumbai,BOM,05:45,07:00,Regulatory Constraints,International,Rescheduled,11,12,3,176.29128375675856
+Bengaluru,BLR,Pune,PNQ,10:30,13:45,Crew Shortage,International,Rescheduled,7,12,6,99.69632599097972
+Jaipur,JAI,Hyderabad,HYD,01:30,03:15,Regulatory Constraints,Domestic,Refunded,28,12,6,73.42422901115157
+Bengaluru,BLR,Delhi,DEL,17:15,18:45,Crew Shortage,Domestic,Rescheduled,23,12,1,76.73434119498027
+Kolkata,CCU,Delhi,DEL,22:00,00:45,Operational Issues,Domestic,Rescheduled,29,12,0,188.58617008594646
+Pune,PNQ,Hyderabad,HYD,19:45,21:00,Regulatory Constraints,Domestic,Rescheduled,13,12,5,212.48423651807326
